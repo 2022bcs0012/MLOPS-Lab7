@@ -8,8 +8,8 @@ pipeline {
     CONTAINER_NAME = "ml_inference_test"
     HOST_PORT      = "8000"
     CONTAINER_PORT = "8000"
-    HEALTH_URL     = "http://localhost:8000/health"
-    PREDICT_URL    = "http://localhost:8000/predict"
+    HEALTH_URL     = "http://host.docker.internal:8000/health"
+    PREDICT_URL    = "http://host.docker.internal:8000/predict"
   }
 
   stages {
